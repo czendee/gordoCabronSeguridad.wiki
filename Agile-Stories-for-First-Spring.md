@@ -5,7 +5,7 @@
 ### Stories
 
 * As  a IT Admin   I want to have a company domain  so that Customers and Public  can access the Company website
-    Acceptance criteria: Company domain is obtained for two years
+  ##  Acceptance criteria: Company domain is obtained for two years
 
 * As  a Company Owner   I want to have a company domain  hosted in a public server so that Customers and Public  can access the Company website
     Acceptance  Criteria: Company domain is hosted in a server  for two years
