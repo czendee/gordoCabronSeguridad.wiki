@@ -5,13 +5,13 @@
 ### Stories
 
 * As  a IT Admin   I want to have a company domain  so that Customers and Public  can access the Company website
-  #  Acceptance criteria: Company domain is obtained for two years
+  __  Acceptance criteria: Company domain is obtained for two years
 
 * As  a Company Owner   I want to have a company domain  hosted in a public server so that Customers and Public  can access the Company website
-  #  Acceptance  Criteria: Company domain is hosted in a server  for two years
+  ##  Acceptance  Criteria: Company domain is hosted in a server  for two years
 
 * As  a Company Owner   I want to have a company website to welcome the customers  so that Customers and Public  can obtain information about our services, our success stories using the internet.
-  #   Acceptance Criteria: Company website Welcome page is working as expected.
+  ##   Acceptance Criteria: Company website Welcome page is working as expected.
 
 * As  a Company Owner   I want to have a twitter account for the company   so that Customers and Public  can obtain information about our services, our success stories using the internet.
   #   Acceptance Criteria: Company twitter  is created  as expected.
